@@ -6,14 +6,17 @@ The site presents Pauline as a computational biologist and PhD researcher, with 
 
 ## Implementation
 
-Static HTML, CSS, and progressive-enhancement JavaScript. No build, external runtime dependency, trackers, third-party fonts, or API keys are required. GitHub Pages serves the root of `main`; `.nojekyll` is preserved. The entire site, including methods disclosures, remains usable without JavaScript. JavaScript adds mobile navigation and an interactive benchmark metric switch.
+The homepage is an academic-first portfolio introducing Pauline's doctoral research, academic background, teaching, and public research software. The original detailed technical portfolio, including its benchmark figures, caveats, and links, is preserved at `software.html`.
 
-- `index.html` — content, semantic structure, evidence links, SEO and social metadata.
-- `styles.css` — responsive design, keyboard focus, reduced-motion and print styles.
-- `script.js` — navigation, section indicators, and fixed source-verified benchmark values.
-- `assets/` — local photographs, project figure, decorative helix, social preview, favicon, and licensed fonts.
+- `index.html` — academic homepage with local portrait and teaching/outreach photos.
+- `cv.html` — printable web CV containing the documented academic record, presentations, teaching, honors, service, experience, and selected software.
+- `academic.css` — responsive, accessible styles for the academic pages.
+- `software.html`, `styles.css`, `script.js` — existing detailed portfolio and interactive project evidence.
+- `assets/` — existing photographs, figures, typefaces and artwork.
 
-To preview locally, serve this directory with any static server, for example `python -m http.server 8000`, and open the returned local address. GitHub Pages deploys automatically after a commit to its publishing branch. The site's previous version remains recoverable in Git history.
+No build process or external dependencies are required. Serve locally using `python -m http.server 8000`. GitHub Pages serves the root of `main`; the previous versions remain available in Git history.
+
+The academic pages use Pauline’s October 2026 CV, her public GitHub profile README (reviewed January 2027), and the prior academic portfolio. Conference presentations, fellowships, professional service, and degree dates are drawn from the CV. The academic contact is the institutional email from the CV. No unverified peer-reviewed publication list or unpublished dissertation results were added. The 125-individual, seven-state sampling scope is already public in the GitHub profile.
 
 ## Content provenance
 
@@ -37,6 +40,4 @@ Existing unused GeneScope synthetic demo and PopGenMapper example assets remain 
 
 ## Verification
 
-The redesign was visually reviewed in a browser at desktop, tablet, and narrow mobile widths. Checks covered the mobile menu, automatic menu closure after navigation, benchmark metric switching, methods disclosure, horizontal overflow, image loading, and the no-JavaScript navigation fallback. Static checks cover JavaScript syntax, formatting, local asset paths, internal anchors, unique IDs, JSON-LD, and SVG validity. Research values were checked against the source reports above.
-
-![Homepage preview](docs/portfolio-preview.png)
+The original software view retains its documented data and calculations unchanged. The academic homepage and CV have been statically checked for unique IDs, internal links, local asset paths, and structured data. A live visual review is still needed. Review the academic details and add peer-reviewed publications only after complete citations and status are verified.
